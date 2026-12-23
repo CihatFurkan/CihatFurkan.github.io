@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cihat Furkan Köse | Yazılım Geliştirici Portfolyosu</title>
+    <!-- Google arama sonuçlarında başlığın altında görünen açıklama -->
+    <meta name="description"
+        content="Cihat Furkan Köse'nin portfolyosu. C#, ASP.NET, SQL, Python ve web teknolojileri üzerine projeler ve çalışmalar.">
+    <!-- Tarayıcı sekmesindeki küçük simge -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Yazı tipi -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Simgeler -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- site.css en sonda: aynı özelliği iki dosya da verirse sonra gelen kazanır,
+         böylece Bootstrap'in ayarlarını kendi dosyamızdan değiştirebiliriz. -->
+    <link rel="stylesheet" href="site.css">
+</head>
+
+<!-- data-bs-spy="scroll": Sayfa kaydırıldıkça ekrandaki bölümün menü bağlantısına
+     active sınıfını ekler. data-bs-target hangi menünün izleneceğini belirtir.
+     data-bs-root-margin: Ekranın alt yarısını saymaz; yoksa kısa bölümlerde
+     bir sonraki bölüm de göründüğü için menüde yanlış bağlantı işaretlenir. -->
+
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-root-margin="0px 0px -50%">
+
+    <!-- = MENÜ = -->
+    <!-- sticky-top: kaydırınca menü ekranın üstünde kalır.
+         data-bs-theme="dark": mobil menü simgesini koyu zemine uygun açık renge çevirir. -->
+    <nav class="navbar navbar-expand-lg nav-custom shadow sticky-top" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand" href="#hakkimda">
+                <img src="logo-kucuk.png" id="logo" alt="CFK - Sayfanın başına dön">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Menüyü aç veya kapat">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#hakkimda">Hakkımda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projeler">Projeler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#yetkinlikler">Yetkinlikler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#calismalar">Çalışmalar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- = GİRİŞ (HAKKIMDA) = -->
+    <header id="hakkimda" class="giris text-bg-dark bg-gradient">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 py-5">
+                    <p class="unvan mb-3">Yazılım Geliştirici Adayı ♦ Yazılım ve Yapay Zekâ Teknolojileri</p>
+                    <h1 class="mb-4">Merhaba, ben<br>Cihat Furkan Köse</h1>
+                    <p class="tanitim mb-4">
+                        Yazılım geliştirme ve yapay zekâ teknolojilerine ilgi duyan bir yazılım geliştirici adayıyım.
+                        C#, ASP.NET, SQL, Python ve web teknolojileri üzerine çalışıyor;
+                        öğrendiklerimi uygulamalı projeler geliştirerek pekiştiriyorum.
+                        Hedefim, teknik yetkinliklerimi sürekli geliştirerek gerçek problemlere
+                        çözüm üreten yazılımlar geliştirmek.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <a href="#projeler" class="btn btn-lg btn-acik">Projelerimi İncele</a>
+                        <a href="#iletisim" class="btn btn-lg btn-cerceve">İletişime Geç</a>
+                    </div>
+                    <!-- aria-label: Bağlantıda yazı olmadığı için ekran okuyucular bu metni okur. -->
+                    <div class="sosyal d-flex gap-2">
+                        <a href="https://github.com/CihatFurkan" target="_blank" rel="noopener noreferrer"
+                            title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/cihat-furkan-k%C3%B6se/" target="_blank"
+                            rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://medium.com/@cihatfurkan17" target="_blank" rel="noopener noreferrer"
+                            title="Medium" aria-label="Medium"><i class="fa-brands fa-medium"></i></a>
+                        <a href="mailto:cihatfurkan17@gmail.com" title="E-posta" aria-label="E-posta"><i
+                                class="fa-solid fa-square-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <img src="profil.jpeg" alt="Cihat Furkan Köse" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- = PROJELER = -->
+        <section id="projeler" class="bolum">
+            <div class="container">
+                <h2 class="bolum-baslik">Son Projelerim</h2>
+
+                <!-- 1. Proje: Demirbaş Takip Sistemi -->
+                <!-- g-0: Görsel ile yazı arasındaki sütun boşluğunu kaldırır, görsel kartın kenarına yapışır. -->
+                <article class="proje shadow mb-5">
+                    <div class="row g-0">
+                        <div class="col-lg-6">
+                            <img src="demirbas.jpeg" class="proje-gorsel" loading="lazy"
+                                alt="Demirbaş Takip Sistemi için temsili görsel">
+                        </div>
+                        <div class="col-lg-6 p-4 p-xl-5">
+                            <h3>Demirbaş Takip Sistemi</h3>
+                            <p class="fw-semibold">
+                                <i class="fa-solid fa-screwdriver-wrench me-1"></i>
+                                Geliştirme aşamasında
+                            </p>
+                            <p>
+                                Şirket demirbaşlarını yönetmek, envanter kayıtlarını takip etmek ve personele
+                                yapılan zimmet işlemlerini izlemek amacıyla geliştirdiğim bir masaüstü uygulaması.
+                            </p>
+                            <h4 class="h6 fw-bold">Hedeflenen özellikler</h4>
+                            <ul>
+                                <li>Envanter kayıtlarının takibi</li>
+                                <li>Demirbaş kategorilerinin yönetimi</li>
+                                <li>Ekipmanların personele zimmetlenmesi</li>
+                                <li>Zimmet ve iade süreçlerinin izlenmesi</li>
+                            </ul>
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="etiket">C#</span>
+                                <span class="etiket">Windows Forms</span>
+                                <span class="etiket">SQL Server</span>
+                                <span class="etiket">Entity Framework Core</span>
+                            </div>
+
+                            <a href="https://github.com/CihatFurkan?tab=repositories" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-lacivert">
+                                <i class="fa-brands fa-github me-1"></i>
+                                GitHub Depolarım
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Proje: C# Programlama Projeleri -->
+                <!-- order-lg-2: Geniş ekranda görseli sağa alır; telefonda görsel yine üstte kalır. -->
+                <article class="proje shadow">
+                    <div class="row g-0">
+                        <div class="col-lg-6 order-lg-2">
+                            <img src="csharp.jpeg" class="proje-gorsel" loading="lazy"
+                                alt="C# Programlama Projeleri için temsili görsel">
+                        </div>
+                        <div class="col-lg-6 p-4 p-xl-5">
+                            <h3>C# Programlama Projeleri</h3>
+                            <p>
+                                Programlama becerilerimi ve problem çözme yeteneğimi geliştirmek amacıyla
+                                hazırladığım C# konsol uygulamalarından oluşan bir koleksiyon.
+                            </p>
+                            <h4 class="h6 fw-bold">Odaklandığım konular</h4>
+                            <ul>
+                                <li>Nesne yönelimli programlama</li>
+                                <li>Sınıflar, metotlar ve koleksiyonlar</li>
+                                <li>Kalıtım ve arayüzler</li>
+                                <li>Hata yönetimi</li>
+                            </ul>
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="etiket">C#</span>
+                                <span class="etiket">OOP</span>
+                                <span class="etiket">Konsol uygulaması</span>
+                            </div>
+
+                            <a href="https://github.com/CihatFurkan?tab=repositories" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-lacivert">
+                                <i class="fa-brands fa-github me-1"></i>
+                                GitHub Depolarım
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- = TEKNİK YETKİNLİKLER = -->
+        <!-- Bir seviyeyi değiştirirken üç yeri birlikte güncelle:
+             görünen yüzde, aria-valuenow ve progress-bar'ın width değeri. -->
+        <section id="yetkinlikler" class="bolum yetkinlikler">
+            <div class="container">
+                <h2 class="bolum-baslik">Teknik Yetkinliklerim</h2>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 gx-4 gy-5">
+
+                    <div class="col">
+                        <div class="d-flex justify-content-between align-items-baseline mb-2">
+                            <h3 class="yetkinlik-ad mb-0">C#</h3>
+                            <span class="yetkinlik-yuzde">%35</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="C# öğrenme seviyesi" aria-valuenow="35"
+                            aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 35%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="d-flex justify-content-between align-items-baseline mb-2">
+                            <h3 class="yetkinlik-ad mb-0">ASP.NET</h3>
+                            <span class="yetkinlik-yuzde">%25</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="ASP.NET öğrenme seviyesi"
+                            aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 25%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="d-flex justify-content-between align-items-baseline mb-2">
+                            <h3 class="yetkinlik-ad mb-0">SQL</h3>
+                            <span class="yetkinlik-yuzde">%30</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="SQL öğrenme seviyesi" aria-valuenow="30"
+                            aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 30%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="d-flex justify-content-between align-items-baseline mb-2">
+                            <h3 class="yetkinlik-ad mb-0">Python</h3>
+                            <span class="yetkinlik-yuzde">%15</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="Python öğrenme seviyesi" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: 15%;"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- = ÇALIŞMA ALANLARI = -->
+        <section id="calismalar" class="bolum zemin-acik">
+            <div class="container">
+                <h2 class="bolum-baslik">Çalışma Alanlarım</h2>
+                <!-- h-100: Aynı satırdaki kartları eşit boya getirir.
+                     flex-column + mt-auto: Metin kısa olsa da butonu kartın en altına iter. -->
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4">
+
+                    <div class="col">
+                        <div class="card calisma h-100 shadow-sm">
+                            <!-- Dosya adındaki # işareti adreste %23 olarak yazılır. -->
+                            <img src="C%23.jpeg" class="card-img-top" loading="lazy" alt="">
+                            <div class="card-body d-flex flex-column p-4">
+                                <h3 class="card-title h5">C# Projeleri</h3>
+                                <p class="card-text">
+                                    Nesne yönelimli programlama, veri yapıları ve yazılım geliştirme
+                                    kavramlarını uygulamalı projelerle hayata geçirdiğim C# çalışmalarımı
+                                    inceleyebilirsiniz.
+                                </p>
+                                <a href="https://github.com/CihatFurkan?tab=repositories" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-dark mt-auto align-self-start">
+                                    Projeleri Görüntüle
+                                    <i class="fa-brands fa-github ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card calisma h-100 shadow-sm">
+                            <img src="sql.jpeg" class="card-img-top" loading="lazy" alt="">
+                            <div class="card-body d-flex flex-column p-4">
+                                <h3 class="card-title h5">SQL ve Veritabanı</h3>
+                                <p class="card-text">
+                                    Veritabanı tasarımı, SQL sorguları, tablolar arası ilişkiler
+                                    ve veri yönetimini içeren çalışmalarımı inceleyebilirsiniz.
+                                </p>
+                                <a href="https://github.com/CihatFurkan?tab=repositories" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-dark mt-auto align-self-start">
+                                    Projeleri Görüntüle
+                                    <i class="fa-brands fa-github ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card calisma h-100 shadow-sm">
+                            <img src="web-development.jpeg" class="card-img-top" loading="lazy" alt="">
+                            <div class="card-body d-flex flex-column p-4">
+                                <h3 class="card-title h5">Web Geliştirme</h3>
+                                <p class="card-text">
+                                    HTML, CSS, Bootstrap ve modern web teknolojilerini kullanarak
+                                    geliştirdiğim web projelerini keşfedebilirsiniz.
+                                </p>
+                                <a href="https://github.com/CihatFurkan?tab=repositories" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-outline-dark mt-auto align-self-start">
+                                    Projeleri Görüntüle
+                                    <i class="fa-brands fa-github ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card calisma h-100 shadow-sm">
+                            <img src="learning-development.jpeg" class="card-img-top" loading="lazy" alt="">
+                            <div class="card-body d-flex flex-column p-4">
+                                <h3 class="card-title h5">Öğrenme ve Gelişim</h3>
+                                <p class="card-text">
+                                    Yazılım geliştirme yolculuğumu, öğrenme deneyimlerimi, teknik
+                                    notlarımı ve kendimi geliştirme sürecimi takip edebilirsiniz.
+                                </p>
+                                <a href="https://medium.com/@cihatfurkan17" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-outline-dark mt-auto align-self-start">
+                                    Yazıları Oku
+                                    <i class="fa-brands fa-medium ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- = İLETİŞİM = -->
+        <section id="iletisim" class="bolum iletisim text-bg-secondary">
+            <div class="container">
+                <div class="row gx-4 gy-5 align-items-center">
+                    <div class="col-lg-5">
+                        <h2 class="bolum-baslik">Birlikte Çalışalım</h2>
+                        <p class="fs-5">
+                            Profesyonel bir yazılım geliştirici olma yolunda ilerliyor ve gerçek projelerde
+                            birlikte çalışma fırsatlarını değerlendiriyorum. Kullanışlı yazılım çözümleri
+                            geliştirmeye, becerilerimi sürekli iyileştirmeye ve değerli projeler aracılığıyla
+                            deneyim kazanmaya önem veriyorum.
+                        </p>
+                        <a href="mailto:cihatfurkan17@gmail.com" class="link-light fs-5 fw-semibold">
+                            cihatfurkan17@gmail.com
+                        </a>
+                    </div>
+                    <div class="col-lg-7">
+                        <form id="iletisimFormu">
+                            <div class="form-floating mb-3">
+                                <input type="email" name="email" id="email" class="form-control"
+                                    placeholder="E-posta Adresiniz" autocomplete="email" required>
+                                <label for="email">E-posta Adresiniz</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <textarea name="detail" id="detail" class="form-control" placeholder="Proje Detayları"
+                                    required></textarea>
+                                <label for="detail">Proje Detayları</label>
+                            </div>
+                            <button type="submit" class="btn btn-lg btn-lacivert">
+                                <i class="fa-solid fa-paper-plane me-1"></i>
+                                Benimle İletişime Geçin
+                            </button>
+                            <p class="mt-3 mb-0">Butona bastığınızda e-posta uygulamanız hazır bir mesajla açılır.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- = ALT BİLGİ = -->
+    <footer class="text-bg-dark bg-gradient py-4">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <p class="mb-0">&copy; <span id="year"></span> Cihat Furkan Köse</p>
+            <div class="sosyal d-flex gap-2">
+                <a href="https://github.com/CihatFurkan" target="_blank" rel="noopener noreferrer" title="GitHub"
+                    aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/cihat-furkan-k%C3%B6se/" target="_blank" rel="noopener noreferrer"
+                    title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://medium.com/@cihatfurkan17" target="_blank" rel="noopener noreferrer" title="Medium"
+                    aria-label="Medium"><i class="fa-brands fa-medium"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <script>
+        // Geçerli yılı otomatik olarak alır.
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        // Telefonda bir bağlantıya tıklanınca açık menüyü kapatır; yoksa menü bölümün üstünü örter.
+        const menu = document.getElementById("menu");
+        menu.addEventListener("click", function (olay) {
+            const baglantiMi = olay.target.classList.contains("nav-link");
+            if (baglantiMi && menu.classList.contains("show")) {
+                bootstrap.Collapse.getOrCreateInstance(menu).hide();
+            }
+        });
+
+        // Bu site sadece HTML'den oluşuyor, formu alacak bir sunucu yok.
+        // Bu yüzden form bilgileriyle ziyaretçinin e-posta uygulamasında hazır bir mesaj açılır.
+        document.getElementById("iletisimFormu").addEventListener("submit", function (olay) {
+            olay.preventDefault(); // Formun sayfayı yenilemesini engeller.
+
+            const eposta = document.getElementById("email").value;
+            const detay = document.getElementById("detail").value;
+            const metin = detay + "\n\nGönderen: " + eposta;
+
+            // encodeURIComponent: Boşluk ve Türkçe karakterleri adreste kullanılabilecek hale getirir.
+            window.location.href = "mailto:cihatfurkan17@gmail.com"
+                + "?subject=" + encodeURIComponent("Portfolyo üzerinden iletişim")
+                + "&body=" + encodeURIComponent(metin);
+        });
+    </script>
+</body>
+
+</html>
